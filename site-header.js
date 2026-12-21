@@ -39,7 +39,7 @@
             </span>`;
     };
     const langKey = 'tesla-tracker-lang';
-    let lang = localStorage.getItem(langKey) || 'CN';
+    let lang = 'CN'; // 英文版尚未上线：语言固定中文，语言按钮保留占位
     if (lang !== 'EN' && lang !== 'CN') lang = 'CN';
 
     const themeSaved = localStorage.getItem('tesla-tracker-theme');
@@ -137,10 +137,12 @@
     }
     syncThemeColor();
 
-    // 子页正文仅中文：移除语言切换按钮并固定 zh-CN，避免按钮空转、避免把中文页标成 lang=en
-    if (langBtn) langBtn.remove();
+    // 英文版尚未上线：语言固定中文，语言按钮保留占位不切换（英文版上线后把下面 aria-disabled 与点击处的 return 去掉即可）
     document.documentElement.lang = 'zh-CN';
-    document.documentElement.removeAttribute('data-lang');
+    if (langBtn) {
+        langBtn.setAttribute('aria-disabled', 'true');
+        langBtn.setAttribute('title', '英文版筹备中');
+    }
 
     function closeMobileMenu() {
         if (mobileMenu) mobileMenu.hidden = true;
@@ -190,6 +192,7 @@
     }
     if (langBtn) {
         langBtn.addEventListener('click', function () {
+            if (langBtn.getAttribute('aria-disabled') === 'true') return; // 英文版尚未上线
             lang = lang === 'CN' ? 'EN' : 'CN';
             localStorage.setItem(langKey, lang);
             document.documentElement.lang = lang === 'EN' ? 'en' : 'zh-CN';
