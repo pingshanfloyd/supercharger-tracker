@@ -30,6 +30,8 @@ Tracking how the Supercharger network opens up to other brands of electric vehic
 | `reports/YYYYMM.html` | A monthly report (e.g. `reports/202612.html`) |
 | `about.html` | Methodology, legal notice, data credits |
 | `archive.html` | Archive entry point |
+| `ai.html` | AI page: copy-paste prompts for AI agents |
+| `llms.txt` | Machine-readable contract for AI agents: data files, fields, rules, dev brief |
 
 ## Data files (`data/`)
 
@@ -101,6 +103,8 @@ This is an independent third-party data project. "Supercharger" is used here as 
 | `reports/YYYYMM.html` | 月度报告正文（如 `reports/202612.html`） |
 | `about.html` | 口径说明、法律声明、数据致谢 |
 | `archive.html` | 历史归档入口 |
+| `ai.html` | AI 页：给 AI Agent 复制的提示词 |
+| `llms.txt` | 写给 AI Agent 的完整说明：数据文件、字段、口径、开发任务书 |
 
 ## 数据文件（`data/`）
 
