@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-17",
+  "generatedAt": "2026-12-22",
   "source": "monthly countries_regions snapshots",
   "months": [
     "2026-11",
@@ -170,7 +170,7 @@
     "CN": {
       "iso2": "CN",
       "name": "中国内地",
-      "nameEn": "People's Republic of China",
+      "nameEn": "Mainland China",
       "market": "asia_pacific",
       "history": {
         "2026-11": {
@@ -210,7 +210,7 @@
     "CZ": {
       "iso2": "CZ",
       "name": "捷克",
-      "nameEn": "Czech Republic",
+      "nameEn": "Czechia",
       "market": "europe",
       "history": {
         "2026-11": {
@@ -390,7 +390,7 @@
     "HK": {
       "iso2": "HK",
       "name": "中国香港",
-      "nameEn": "Hong Kong",
+      "nameEn": "Hong Kong, China",
       "market": "asia_pacific",
       "history": {
         "2026-11": {
@@ -730,7 +730,7 @@
     "MO": {
       "iso2": "MO",
       "name": "中国澳门",
-      "nameEn": "Macao",
+      "nameEn": "Macao, China",
       "market": "asia_pacific",
       "history": {
         "2026-11": {
@@ -1110,7 +1110,7 @@
     "TW": {
       "iso2": "TW",
       "name": "中国台湾",
-      "nameEn": "Taiwan, Province of China",
+      "nameEn": "Taiwan, China",
       "market": "asia_pacific",
       "history": {
         "2026-11": {
@@ -1130,7 +1130,7 @@
     "US": {
       "iso2": "US",
       "name": "美国",
-      "nameEn": "United States of America",
+      "nameEn": "United States",
       "market": "americas",
       "history": {
         "2026-11": {

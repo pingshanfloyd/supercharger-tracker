@@ -97,7 +97,8 @@ html[data-theme="light"] .back-link { color: #2e6cdb; }
     .placeholder-card { padding: 44px 18px 40px; }
     .site-content { padding-bottom: 56px; }
 }
-/* AI 页：提示词卡片 */
+
+/* AI 提示词卡片（关于本站） */
 .prompt-card {
     border: 1px solid #1e1e30;
     border-radius: 12px;

@@ -7,6 +7,9 @@
 <meta name="description" content="关于超充开放追踪：建立网站的宗旨、计算逻辑、法律声明与数据来源致谢。">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://tesla.gann.ing/about.html">
+<link rel="alternate" hreflang="zh-CN" href="https://tesla.gann.ing/about.html">
+<link rel="alternate" hreflang="en" href="https://tesla.gann.ing/en/about.html">
+<link rel="alternate" hreflang="x-default" href="https://tesla.gann.ing/about.html">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://tesla.gann.ing/about.html">
 <meta property="og:title" content="关于本站 | 超充开放追踪">
@@ -14,6 +17,7 @@
 <meta property="og:image" content="https://tesla.gann.ing/og-image.png">
 <meta property="og:site_name" content="超充开放追踪">
 <meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="关于本站 | 超充开放追踪">
 <meta name="twitter:description" content="关于超充开放追踪：建立网站的宗旨、计算逻辑、法律声明与数据来源致谢。">
@@ -26,11 +30,11 @@
 <link rel="stylesheet" href="site-header.css">
 <link rel="stylesheet" href="subpage.css">
 <link rel="stylesheet" href="site-footer.css">
-<script defer src="https://cloud.umami.is/script.js" data-website-id="13c497f5-bb24-48eb-8599-ac65e513d4b1"></script>
 </head>
 <body data-page="about" data-root="./">
 <div class="site-shell">
     <div id="siteHeaderMount"></div>
+    <script src="site-i18n.js"></script>
     <script src="site-header.js"></script>
     <main class="site-content">
         <div class="page-head">
@@ -44,7 +48,7 @@
             <p>在检索资料时，我们发现 supercharge.info 的数据公开、更新及时，受其启发建立了本站，从国家/地区层面持续追踪超充桩的开放情况。</p>
         </section>
 
-        <section class="section">
+        <section class="section" id="method">
             <h2>计算逻辑</h2>
             <p>本站不重新判断站点状态，而是直接聚合 <a href="https://supercharge.info/" target="_blank" rel="noopener noreferrer">supercharge.info</a> 的公开字段。核心口径如下：</p>
             <ul>
