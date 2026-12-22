@@ -132,4 +132,45 @@
                     <h2>Country/region rankings</h2>
                     <p class="chart-sub" id="rankSub">Sorted by stall open rate, highest first</p>
                 </div>
-                <div class="chart-act                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       
+                <div class="chart-actions">
+                    <button type="button" class="chart-btn" id="rankPng">Export PNG</button>
+                    <button type="button" class="chart-btn" id="rankCsv">Export CSV</button>
+                </div>
+            </div>
+
+            <div class="rank-toolbar">
+                <div class="metric-tabs" id="rankMetrics" role="tablist" aria-label="Ranking metric">
+                    <button type="button" class="metric-tab" data-metric="totalStalls" role="tab" aria-selected="false">Total stalls</button>
+                    <button type="button" class="metric-tab" data-metric="openStalls" role="tab" aria-selected="false">Open stalls</button>
+                    <button type="button" class="metric-tab" data-metric="stallOpenPct" role="tab" aria-selected="true">Stall open rate</button>
+                    <button type="button" class="metric-tab" data-metric="publicDcSharePct" role="tab" aria-selected="false">Share of public DC</button>
+                </div>
+                <div class="rank-filters">
+                    <select id="rankMarket" class="chart-select" aria-label="Filter by market">
+                        <option value="all">All regions</option>
+                    </select>
+                    <input id="rankSearch" class="chart-input" type="search" placeholder="Search countries/regions…" aria-label="Search countries or regions" autocomplete="off">
+                    <select id="rankTopN" class="chart-select" aria-label="Number of rows">
+                        <option value="10">Top 10</option>
+                        <option value="20" selected>Top 20</option>
+                        <option value="all">All</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="chart-legend" id="rankLegend"></div>
+            <div class="chart-stage rank-stage" id="rankStage">
+                <svg id="rankChart" role="img" aria-label="Horizontal bar chart of country/region metric rankings"></svg>
+                <div class="chart-tooltip" id="rankTooltip" hidden></div>
+            </div>
+            <div class="chart-foot" id="rankFoot"></div>
+        </section>
+
+        <div id="siteFooterMount"></div>
+    </main>
+</div>
+<script src="../vendor/d3.min.js"></script>
+<script src="../site-footer.js"></script>
+<script src="../charts.js"></script>
+</body>
+</html>
