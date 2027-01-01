@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-22",
+  "generatedAt": "2027-01-01",
   "source": "monthly all_sites snapshots",
   "months": [
     {
@@ -30,6 +30,13 @@
       "totalStalls": 101249,
       "openStalls": 74459,
       "openRatePct": 73.54
+    },
+    {
+      "period": "2027-01",
+      "label": "2027年1月",
+      "totalStalls": 101932,
+      "openStalls": 75451,
+      "openRatePct": 74.02
     }
   ]
 }
