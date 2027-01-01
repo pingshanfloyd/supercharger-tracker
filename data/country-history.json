@@ -1,10 +1,11 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-22",
+  "generatedAt": "2027-01-01",
   "source": "monthly countries_regions snapshots",
   "months": [
     "2026-11",
-    "2026-12"
+    "2026-12",
+    "2027-01"
   ],
   "countries": {
     "AE": {
@@ -24,6 +25,12 @@
           "openStalls": 0,
           "stallOpenPct": 0.0,
           "publicDcSharePct": 0.0
+        },
+        "2027-01": {
+          "totalStalls": 327,
+          "openStalls": 0,
+          "stallOpenPct": 0.0,
+          "publicDcSharePct": null
         }
       }
     },
@@ -44,6 +51,12 @@
           "openStalls": 710,
           "stallOpenPct": 100.0,
           "publicDcSharePct": 7.51
+        },
+        "2027-01": {
+          "totalStalls": 707,
+          "openStalls": 707,
+          "stallOpenPct": 100.0,
+          "publicDcSharePct": null
         }
       }
     },
@@ -64,6 +77,12 @@
           "openStalls": 918,
           "stallOpenPct": 66.14,
           "publicDcSharePct": 16.95
+        },
+        "2027-01": {
+          "totalStalls": 1570,
+          "openStalls": 1116,
+          "stallOpenPct": 71.08,
+          "publicDcSharePct": null
         }
       }
     },
@@ -84,6 +103,12 @@
           "openStalls": 450,
           "stallOpenPct": 98.25,
           "publicDcSharePct": 4.92
+        },
+        "2027-01": {
+          "totalStalls": 458,
+          "openStalls": 450,
+          "stallOpenPct": 98.25,
+          "publicDcSharePct": null
         }
       }
     },
@@ -104,6 +129,12 @@
           "openStalls": 0,
           "stallOpenPct": 0.0,
           "publicDcSharePct": 0.0
+        },
+        "2027-01": {
+          "totalStalls": 34,
+          "openStalls": 0,
+          "stallOpenPct": 0.0,
+          "publicDcSharePct": null
         }
       }
     },
@@ -124,6 +155,12 @@
           "openStalls": 2600,
           "stallOpenPct": 68.6,
           "publicDcSharePct": 27.04
+        },
+        "2027-01": {
+          "totalStalls": 3818,
+          "openStalls": 2644,
+          "stallOpenPct": 69.25,
+          "publicDcSharePct": null
         }
       }
     },
@@ -144,6 +181,12 @@
           "openStalls": 536,
           "stallOpenPct": 96.4,
           "publicDcSharePct": 10.27
+        },
+        "2027-01": {
+          "totalStalls": 556,
+          "openStalls": 536,
+          "stallOpenPct": 96.4,
+          "publicDcSharePct": null
         }
       }
     },
@@ -164,6 +207,12 @@
           "openStalls": 0,
           "stallOpenPct": 0.0,
           "publicDcSharePct": 0.0
+        },
+        "2027-01": {
+          "totalStalls": 12,
+          "openStalls": 0,
+          "stallOpenPct": 0.0,
+          "publicDcSharePct": null
         }
       }
     },
@@ -184,6 +233,12 @@
           "openStalls": 5515,
           "stallOpenPct": 41.31,
           "publicDcSharePct": 0.23
+        },
+        "2027-01": {
+          "totalStalls": 13518,
+          "openStalls": 5690,
+          "stallOpenPct": 42.09,
+          "publicDcSharePct": null
         }
       }
     },
@@ -204,6 +259,12 @@
           "openStalls": 0,
           "stallOpenPct": 0.0,
           "publicDcSharePct": 0.0
+        },
+        "2027-01": {
+          "totalStalls": 12,
+          "openStalls": 0,
+          "stallOpenPct": 0.0,
+          "publicDcSharePct": null
         }
       }
     },
@@ -224,6 +285,12 @@
           "openStalls": 220,
           "stallOpenPct": 100.0,
           "publicDcSharePct": 7.63
+        },
+        "2027-01": {
+          "totalStalls": 220,
+          "openStalls": 220,
+          "stallOpenPct": 100.0,
+          "publicDcSharePct": null
         }
       }
     },
@@ -244,6 +311,12 @@
           "openStalls": 4779,
           "stallOpenPct": 99.75,
           "publicDcSharePct": 7.93
+        },
+        "2027-01": {
+          "totalStalls": 4787,
+          "openStalls": 4775,
+          "stallOpenPct": 99.75,
+          "publicDcSharePct": null
         }
       }
     },
@@ -264,6 +337,12 @@
           "openStalls": 890,
           "stallOpenPct": 99.33,
           "publicDcSharePct": 8.68
+        },
+        "2027-01": {
+          "totalStalls": 880,
+          "openStalls": 874,
+          "stallOpenPct": 99.32,
+          "publicDcSharePct": null
         }
       }
     },
@@ -284,6 +363,12 @@
           "openStalls": 23,
           "stallOpenPct": 100.0,
           "publicDcSharePct": 1.6
+        },
+        "2027-01": {
+          "totalStalls": 23,
+          "openStalls": 23,
+          "stallOpenPct": 100.0,
+          "publicDcSharePct": null
         }
       }
     },
@@ -304,6 +389,12 @@
           "openStalls": 1454,
           "stallOpenPct": 97.06,
           "publicDcSharePct": 10.26
+        },
+        "2027-01": {
+          "totalStalls": 1512,
+          "openStalls": 1468,
+          "stallOpenPct": 97.09,
+          "publicDcSharePct": null
         }
       }
     },
@@ -324,6 +415,12 @@
           "openStalls": 458,
           "stallOpenPct": 92.71,
           "publicDcSharePct": 8.38
+        },
+        "2027-01": {
+          "totalStalls": 490,
+          "openStalls": 454,
+          "stallOpenPct": 92.65,
+          "publicDcSharePct": null
         }
       }
     },
@@ -344,6 +441,12 @@
           "openStalls": 4535,
           "stallOpenPct": 97.48,
           "publicDcSharePct": 9.45
+        },
+        "2027-01": {
+          "totalStalls": 4670,
+          "openStalls": 4553,
+          "stallOpenPct": 97.49,
+          "publicDcSharePct": null
         }
       }
     },
@@ -364,6 +467,12 @@
           "openStalls": 2070,
           "stallOpenPct": 63.07,
           "publicDcSharePct": 8.09
+        },
+        "2027-01": {
+          "totalStalls": 3340,
+          "openStalls": 2162,
+          "stallOpenPct": 64.73,
+          "publicDcSharePct": null
         }
       }
     },
@@ -384,6 +493,12 @@
           "openStalls": 36,
           "stallOpenPct": 69.23,
           "publicDcSharePct": 1.78
+        },
+        "2027-01": {
+          "totalStalls": 52,
+          "openStalls": 36,
+          "stallOpenPct": 69.23,
+          "publicDcSharePct": null
         }
       }
     },
@@ -404,6 +519,12 @@
           "openStalls": 120,
           "stallOpenPct": 25.05,
           "publicDcSharePct": 3.34
+        },
+        "2027-01": {
+          "totalStalls": 467,
+          "openStalls": 120,
+          "stallOpenPct": 25.7,
+          "publicDcSharePct": null
         }
       }
     },
@@ -424,6 +545,12 @@
           "openStalls": 166,
           "stallOpenPct": 83.0,
           "publicDcSharePct": 14.64
+        },
+        "2027-01": {
+          "totalStalls": 200,
+          "openStalls": 174,
+          "stallOpenPct": 87.0,
+          "publicDcSharePct": null
         }
       }
     },
@@ -444,6 +571,12 @@
           "openStalls": 262,
           "stallOpenPct": 100.0,
           "publicDcSharePct": 15.36
+        },
+        "2027-01": {
+          "totalStalls": 262,
+          "openStalls": 262,
+          "stallOpenPct": 100.0,
+          "publicDcSharePct": null
         }
       }
     },
@@ -464,6 +597,12 @@
           "openStalls": 168,
           "stallOpenPct": 88.42,
           "publicDcSharePct": 9.84
+        },
+        "2027-01": {
+          "totalStalls": 190,
+          "openStalls": 168,
+          "stallOpenPct": 88.42,
+          "publicDcSharePct": null
         }
       }
     },
@@ -484,6 +623,12 @@
           "openStalls": 8,
           "stallOpenPct": 3.48,
           "publicDcSharePct": 0.5
+        },
+        "2027-01": {
+          "totalStalls": 230,
+          "openStalls": 8,
+          "stallOpenPct": 3.48,
+          "publicDcSharePct": null
         }
       }
     },
@@ -504,6 +649,12 @@
           "openStalls": 24,
           "stallOpenPct": 60.0,
           "publicDcSharePct": 0.07
+        },
+        "2027-01": {
+          "totalStalls": 44,
+          "openStalls": 28,
+          "stallOpenPct": 63.64,
+          "publicDcSharePct": null
         }
       }
     },
@@ -524,6 +675,12 @@
           "openStalls": 189,
           "stallOpenPct": 100.0,
           "publicDcSharePct": 21.31
+        },
+        "2027-01": {
+          "totalStalls": 205,
+          "openStalls": 205,
+          "stallOpenPct": 100.0,
+          "publicDcSharePct": null
         }
       }
     },
@@ -544,6 +701,12 @@
           "openStalls": 1420,
           "stallOpenPct": 91.14,
           "publicDcSharePct": 7.35
+        },
+        "2027-01": {
+          "totalStalls": 1582,
+          "openStalls": 1456,
+          "stallOpenPct": 92.04,
+          "publicDcSharePct": null
         }
       }
     },
@@ -564,6 +727,12 @@
           "openStalls": 0,
           "stallOpenPct": 0.0,
           "publicDcSharePct": 0.0
+        },
+        "2027-01": {
+          "totalStalls": 14,
+          "openStalls": 0,
+          "stallOpenPct": 0.0,
+          "publicDcSharePct": null
         }
       }
     },
@@ -584,6 +753,12 @@
           "openStalls": 0,
           "stallOpenPct": 0.0,
           "publicDcSharePct": 0.0
+        },
+        "2027-01": {
+          "totalStalls": 814,
+          "openStalls": 0,
+          "stallOpenPct": 0.0,
+          "publicDcSharePct": null
         }
       }
     },
@@ -604,6 +779,12 @@
           "openStalls": 1080,
           "stallOpenPct": 75.9,
           "publicDcSharePct": 1.91
+        },
+        "2027-01": {
+          "totalStalls": 1446,
+          "openStalls": 1119,
+          "stallOpenPct": 77.39,
+          "publicDcSharePct": null
         }
       }
     },
@@ -624,6 +805,12 @@
           "openStalls": 0,
           "stallOpenPct": 0.0,
           "publicDcSharePct": 0.0
+        },
+        "2027-01": {
+          "totalStalls": 10,
+          "openStalls": 0,
+          "stallOpenPct": 0.0,
+          "publicDcSharePct": null
         }
       }
     },
@@ -644,6 +831,12 @@
           "openStalls": 0,
           "stallOpenPct": 0.0,
           "publicDcSharePct": 0.0
+        },
+        "2027-01": {
+          "totalStalls": 10,
+          "openStalls": 0,
+          "stallOpenPct": 0.0,
+          "publicDcSharePct": null
         }
       }
     },
@@ -664,6 +857,12 @@
           "openStalls": 36,
           "stallOpenPct": 100.0,
           "publicDcSharePct": 1.43
+        },
+        "2027-01": {
+          "totalStalls": 36,
+          "openStalls": 36,
+          "stallOpenPct": 100.0,
+          "publicDcSharePct": null
         }
       }
     },
@@ -684,6 +883,12 @@
           "openStalls": 16,
           "stallOpenPct": 100.0,
           "publicDcSharePct": 2.56
+        },
+        "2027-01": {
+          "totalStalls": 16,
+          "openStalls": 16,
+          "stallOpenPct": 100.0,
+          "publicDcSharePct": null
         }
       }
     },
@@ -704,6 +909,12 @@
           "openStalls": 0,
           "stallOpenPct": 0.0,
           "publicDcSharePct": 0.0
+        },
+        "2027-01": {
+          "totalStalls": 16,
+          "openStalls": 0,
+          "stallOpenPct": 0.0,
+          "publicDcSharePct": null
         }
       }
     },
@@ -724,6 +935,12 @@
           "openStalls": 0,
           "stallOpenPct": 0.0,
           "publicDcSharePct": 0.0
+        },
+        "2027-01": {
+          "totalStalls": 24,
+          "openStalls": 0,
+          "stallOpenPct": 0.0,
+          "publicDcSharePct": null
         }
       }
     },
@@ -744,6 +961,12 @@
           "openStalls": 0,
           "stallOpenPct": 0.0,
           "publicDcSharePct": 0.0
+        },
+        "2027-01": {
+          "totalStalls": 27,
+          "openStalls": 0,
+          "stallOpenPct": 0.0,
+          "publicDcSharePct": null
         }
       }
     },
@@ -764,6 +987,12 @@
           "openStalls": 108,
           "stallOpenPct": 50.47,
           "publicDcSharePct": 6.23
+        },
+        "2027-01": {
+          "totalStalls": 210,
+          "openStalls": 104,
+          "stallOpenPct": 49.52,
+          "publicDcSharePct": null
         }
       }
     },
@@ -784,6 +1013,12 @@
           "openStalls": 22,
           "stallOpenPct": 17.46,
           "publicDcSharePct": 0.94
+        },
+        "2027-01": {
+          "totalStalls": 126,
+          "openStalls": 22,
+          "stallOpenPct": 17.46,
+          "publicDcSharePct": null
         }
       }
     },
@@ -804,6 +1039,12 @@
           "openStalls": 1000,
           "stallOpenPct": 100.0,
           "publicDcSharePct": 12.11
+        },
+        "2027-01": {
+          "totalStalls": 1000,
+          "openStalls": 1000,
+          "stallOpenPct": 100.0,
+          "publicDcSharePct": null
         }
       }
     },
@@ -824,6 +1065,12 @@
           "openStalls": 3045,
           "stallOpenPct": 98.19,
           "publicDcSharePct": 24.22
+        },
+        "2027-01": {
+          "totalStalls": 3102,
+          "openStalls": 3046,
+          "stallOpenPct": 98.19,
+          "publicDcSharePct": null
         }
       }
     },
@@ -844,6 +1091,12 @@
           "openStalls": 170,
           "stallOpenPct": 86.73,
           "publicDcSharePct": 14.41
+        },
+        "2027-01": {
+          "totalStalls": 196,
+          "openStalls": 173,
+          "stallOpenPct": 88.27,
+          "publicDcSharePct": null
         }
       }
     },
@@ -864,6 +1117,12 @@
           "openStalls": 0,
           "stallOpenPct": 0.0,
           "publicDcSharePct": 0.0
+        },
+        "2027-01": {
+          "totalStalls": 36,
+          "openStalls": 0,
+          "stallOpenPct": 0.0,
+          "publicDcSharePct": null
         }
       }
     },
@@ -884,6 +1143,12 @@
           "openStalls": 291,
           "stallOpenPct": 84.35,
           "publicDcSharePct": 3.96
+        },
+        "2027-01": {
+          "totalStalls": 345,
+          "openStalls": 291,
+          "stallOpenPct": 84.35,
+          "publicDcSharePct": null
         }
       }
     },
@@ -904,6 +1169,12 @@
           "openStalls": 268,
           "stallOpenPct": 100.0,
           "publicDcSharePct": 4.11
+        },
+        "2027-01": {
+          "totalStalls": 267,
+          "openStalls": 267,
+          "stallOpenPct": 100.0,
+          "publicDcSharePct": null
         }
       }
     },
@@ -924,6 +1195,12 @@
           "openStalls": 0,
           "stallOpenPct": 0.0,
           "publicDcSharePct": 0.0
+        },
+        "2027-01": {
+          "totalStalls": 28,
+          "openStalls": 0,
+          "stallOpenPct": 0.0,
+          "publicDcSharePct": null
         }
       }
     },
@@ -944,6 +1221,12 @@
           "openStalls": 218,
           "stallOpenPct": 100.0,
           "publicDcSharePct": 3.89
+        },
+        "2027-01": {
+          "totalStalls": 218,
+          "openStalls": 218,
+          "stallOpenPct": 100.0,
+          "publicDcSharePct": null
         }
       }
     },
@@ -964,6 +1247,12 @@
           "openStalls": 0,
           "stallOpenPct": 0.0,
           "publicDcSharePct": 0.0
+        },
+        "2027-01": {
+          "totalStalls": 24,
+          "openStalls": 0,
+          "stallOpenPct": 0.0,
+          "publicDcSharePct": null
         }
       }
     },
@@ -984,6 +1273,12 @@
           "openStalls": 0,
           "stallOpenPct": 0.0,
           "publicDcSharePct": 0.0
+        },
+        "2027-01": {
+          "totalStalls": 80,
+          "openStalls": 0,
+          "stallOpenPct": 0.0,
+          "publicDcSharePct": null
         }
       }
     },
@@ -1004,6 +1299,12 @@
           "openStalls": 2091,
           "stallOpenPct": 100.0,
           "publicDcSharePct": 17.29
+        },
+        "2027-01": {
+          "totalStalls": 2127,
+          "openStalls": 2127,
+          "stallOpenPct": 100.0,
+          "publicDcSharePct": null
         }
       }
     },
@@ -1024,6 +1325,12 @@
           "openStalls": 8,
           "stallOpenPct": 10.81,
           "publicDcSharePct": 0.25
+        },
+        "2027-01": {
+          "totalStalls": 78,
+          "openStalls": 78,
+          "stallOpenPct": 100.0,
+          "publicDcSharePct": null
         }
       }
     },
@@ -1044,6 +1351,12 @@
           "openStalls": 84,
           "stallOpenPct": 79.25,
           "publicDcSharePct": 12.65
+        },
+        "2027-01": {
+          "totalStalls": 114,
+          "openStalls": 114,
+          "stallOpenPct": 100.0,
+          "publicDcSharePct": null
         }
       }
     },
@@ -1064,6 +1377,12 @@
           "openStalls": 66,
           "stallOpenPct": 100.0,
           "publicDcSharePct": 3.62
+        },
+        "2027-01": {
+          "totalStalls": 66,
+          "openStalls": 66,
+          "stallOpenPct": 100.0,
+          "publicDcSharePct": null
         }
       }
     },
@@ -1084,6 +1403,12 @@
           "openStalls": 0,
           "stallOpenPct": 0.0,
           "publicDcSharePct": 0.0
+        },
+        "2027-01": {
+          "totalStalls": 313,
+          "openStalls": 0,
+          "stallOpenPct": 0.0,
+          "publicDcSharePct": null
         }
       }
     },
@@ -1104,6 +1429,12 @@
           "openStalls": 422,
           "stallOpenPct": 100.0,
           "publicDcSharePct": 2.22
+        },
+        "2027-01": {
+          "totalStalls": 438,
+          "openStalls": 438,
+          "stallOpenPct": 100.0,
+          "publicDcSharePct": null
         }
       }
     },
@@ -1124,6 +1455,12 @@
           "openStalls": 125,
           "stallOpenPct": 15.49,
           "publicDcSharePct": 2.98
+        },
+        "2027-01": {
+          "totalStalls": 816,
+          "openStalls": 125,
+          "stallOpenPct": 15.32,
+          "publicDcSharePct": null
         }
       }
     },
@@ -1144,6 +1481,12 @@
           "openStalls": 37858,
           "stallOpenPct": 76.24,
           "publicDcSharePct": 46.11
+        },
+        "2027-01": {
+          "totalStalls": 49761,
+          "openStalls": 38082,
+          "stallOpenPct": 76.53,
+          "publicDcSharePct": null
         }
       }
     },
@@ -1164,6 +1507,12 @@
           "openStalls": 0,
           "stallOpenPct": 0.0,
           "publicDcSharePct": 0.0
+        },
+        "2027-01": {
+          "totalStalls": 8,
+          "openStalls": 0,
+          "stallOpenPct": 0.0,
+          "publicDcSharePct": null
         }
       }
     }
